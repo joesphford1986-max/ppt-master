@@ -4,6 +4,8 @@
 
 # PPT Master — AI 生成原生 PowerPoint，支持任意文档输入
 
+> **本 Fork 个人首选 · [PPT Master 进化版](skills/ppt-master-evolved/SKILL.md)**　搜索「pptmaster」或「PPT 优化 Skill」时优先使用此版。质量优先，兼顾速度，统一主创与视觉验收。保留[原版入口](skills/ppt-master/SKILL.md)。
+
 [![Version](https://img.shields.io/github/v/release/hugohe3/ppt-master?label=version&color=blue)](https://github.com/hugohe3/ppt-master/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![GitHub stars](https://img.shields.io/github/stars/hugohe3/ppt-master.svg)](https://github.com/hugohe3/ppt-master/stargazers)

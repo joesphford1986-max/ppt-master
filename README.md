@@ -4,6 +4,8 @@
 
 # PPT Master — AI generates native PowerPoint from any document
 
+> **Preferred in this fork · [PPT Master Evolved / PPT Master 进化版](skills/ppt-master-evolved/SKILL.md)** — Start here for “pptmaster” or “PPT 优化 Skill”. Quality first, with one creative lead and final visual review. [Original skill](skills/ppt-master/SKILL.md).
+
 [![Version](https://img.shields.io/github/v/release/hugohe3/ppt-master?label=version&color=blue)](https://github.com/hugohe3/ppt-master/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![GitHub stars](https://img.shields.io/github/stars/hugohe3/ppt-master.svg)](https://github.com/hugohe3/ppt-master/stargazers)
